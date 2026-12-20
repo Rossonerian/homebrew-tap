@@ -1,30 +1,30 @@
 class OfficeMode < Formula
   desc "Pixel-art terminal office for your AI coding agents"
   homepage "https://github.com/Rossonerian/agent-office"
-  version "2.1.0"
+  version "2.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Rossonerian/agent-office/releases/download/v#{version}/office_mode-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "a16ae17d3862d539d70e3ddb4ae25d56ed5d7d3ec129664bd1c7d7fa55089e87"
+      sha256 "8e2e1e2c4f68123852185e77242d454aa29914cbb6b855bce2759f43a1ccfab7"
     end
 
     on_intel do
       url "https://github.com/Rossonerian/agent-office/releases/download/v#{version}/office_mode-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "7ba12a01ea1a689b24697edc893988cc1a1310c96d6725abfaf1da3e422447bf"
+      sha256 "ac7f70ef470a97c608da5afef3fe12f4b0a96dce2ffab407a964ef226f1fcbf1"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Rossonerian/agent-office/releases/download/v#{version}/office_mode-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5a554ae819185efe22341b3a4efcbd69933d6a7895a52ad3c7877de430321bbd"
+      sha256 "fcc6f5b04713ccce2bd49f6719e35d9426b211495b7d2589bd7397d111c68623"
     end
 
     on_intel do
       url "https://github.com/Rossonerian/agent-office/releases/download/v#{version}/office_mode-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e7d24386ef898ecfba4511452886606e2ef28bbc86037a5d352de6085d327623"
+      sha256 "7b8e8251e87f80aa8bd22411a9ed43ad84b72efeb477de6f927558ce6c512608"
     end
   end
 
